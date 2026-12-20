@@ -1,0 +1,1 @@
+import{R as e,m as t,x as n}from"./B1_SKZdg.js";import{c as r}from"./BSMKJotj.js";import{t as i}from"./CCDfB1on.js";var a=n({__name:`[...slug]`,setup(n){return i({layout:!1,middleware:()=>r(`/`,{replace:!0})}),(n,r)=>(e(),t(`div`))}});export{a as default};
